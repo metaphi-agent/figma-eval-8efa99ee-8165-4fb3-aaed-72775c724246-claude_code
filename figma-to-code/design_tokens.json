@@ -1,0 +1,109 @@
+{
+  "figma_file_key": "cyiw8fOue3IHsBXxWPGDuk",
+  "figma_file_name": "Positivus Landing Page Design (Community)",
+  "main_frame": {
+    "name": "Home",
+    "node_id": "330:762",
+    "width": 1440,
+    "height": 8356
+  },
+  "colors": {
+    "green": {
+      "hex": "#B9FF66",
+      "rgb": "rgb(185, 255, 102)",
+      "description": "Primary brand color"
+    },
+    "dark": {
+      "hex": "#191A23",
+      "rgb": "rgb(25, 26, 35)",
+      "description": "Dark background color"
+    },
+    "black": {
+      "hex": "#000000",
+      "rgb": "rgb(0, 0, 0)",
+      "description": "For text"
+    },
+    "grey": {
+      "hex": "#F3F3F3",
+      "rgb": "rgb(243, 243, 243)",
+      "description": "Light grey background"
+    },
+    "white": {
+      "hex": "#FFFFFF",
+      "rgb": "rgb(255, 255, 255)",
+      "description": "White background"
+    }
+  },
+  "typography": {
+    "font_family": "Space Grotesk",
+    "styles": {
+      "h1": {
+        "font_weight": 700,
+        "font_size": 60,
+        "line_height": "auto"
+      },
+      "h2": {
+        "font_weight": 700,
+        "font_size": 40,
+        "line_height": "auto"
+      },
+      "h3": {
+        "font_weight": 700,
+        "font_size": 30,
+        "line_height": "auto"
+      },
+      "h4": {
+        "font_weight": 700,
+        "font_size": 20,
+        "line_height": "auto"
+      },
+      "p": {
+        "font_weight": 400,
+        "font_size": 18,
+        "line_height": 1.3
+      }
+    }
+  },
+  "components": {
+    "buttons": [
+      "Button primary",
+      "Button secondary",
+      "Button tertiary"
+    ],
+    "headings": [
+      "Green",
+      "Black",
+      "White",
+      "White 2",
+      "Simple green"
+    ],
+    "icons": [
+      "Plus",
+      "Minus"
+    ],
+    "company_logos": [
+      "Amazon",
+      "Dribbble",
+      "Hubspot",
+      "Notion",
+      "Netflix",
+      "Zoom"
+    ]
+  },
+  "spacing": {
+    "section_padding_x": 100,
+    "section_gap": 140,
+    "card_gap": 40,
+    "card_padding": 60,
+    "border_radius": {
+      "card": 45,
+      "button": 14
+    }
+  },
+  "layout": {
+    "container_width": 1440,
+    "content_max_width": 1240,
+    "grid_columns": 12,
+    "gutter": 40
+  }
+}

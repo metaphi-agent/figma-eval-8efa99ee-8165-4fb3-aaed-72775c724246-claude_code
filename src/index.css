@@ -1,0 +1,28 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@theme {
+  --font-sans: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Brand colors */
+  --color-green: #B9FF66;
+  --color-dark: #191A23;
+  --color-grey: #F3F3F3;
+
+  /* Spacing */
+  --spacing-section: 140px;
+
+  /* Border radius */
+  --radius-card: 45px;
+  --radius-button: 14px;
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  color: #000;
+}
+
+* {
+  box-sizing: border-box;
+}

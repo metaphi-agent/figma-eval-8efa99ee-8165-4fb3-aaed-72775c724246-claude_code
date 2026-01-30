@@ -1,0 +1,5 @@
+node_modules/
+ground_truth/
+visual_overview/
+.metaphi/
+.claude/
