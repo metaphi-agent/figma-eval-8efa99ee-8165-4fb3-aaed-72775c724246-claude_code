@@ -1,0 +1,12 @@
+{
+  "figma_file_key": "cyiw8fOue3IHsBXxWPGDuk",
+  "total_frames": 1,
+  "frames": [
+    {
+      "name": "Home",
+      "node_id": "330:762",
+      "gt_image": "Home.png",
+      "target_route": "/"
+    }
+  ]
+}
