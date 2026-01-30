@@ -8,5 +8,11 @@
       "gt_image": "Home.png",
       "target_route": "/"
     }
-  ]
+  ],
+  "github_repo": "metaphi-agent/figma-eval-8efa99ee-8165-4fb3-aaed-72775c724246-claude_code",
+  "status": "completed",
+  "components": {
+    "ui": ["Button", "SectionHeading", "ArrowLink"],
+    "blocks": ["Header", "Hero", "Logos", "Services", "CTA", "CaseStudies", "Process", "Team", "Testimonials", "Contact", "Footer"]
+  }
 }
